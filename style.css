@@ -1,0 +1,146 @@
+*{
+    padding: 0;
+    margin: 0;
+    /* border: 3px solid; */
+}
+
+
+#top{
+    background-color: rgb(79, 41, 41);
+    width: 100%;
+    height: 50px;
+}
+h4{
+    font-size: larger;
+    padding: 10px;
+    text-align: center;
+    color: wheat;
+
+}
+h4:hover{
+    color: rgb(164, 97, 97);
+}
+header{
+    width: 99.8%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid burlywood;
+    background-color: bisque;
+}
+header img{
+    border-radius: 50%;
+    box-shadow: 4px 5px 4px;
+}
+header h1{
+    font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 1px 2px ;
+  color: chocolate;
+}
+header i{
+    font-size: larger;
+    padding: 20px;
+    color: chocolate;
+
+}
+#image{
+    width: 100%;
+    height: 600px;
+    background-image: url('https://cdn.pixabay.com/photo/2020/09/21/05/57/coffee-5589036_1280.jpg');
+    background-size: cover;
+    background-position: bottom;
+    background-attachment: fixed;
+}
+#image h2{
+    position: absolute;
+    top: 50%;
+    left: 75%;
+    color: burlywood;
+    text-shadow: 4px 5px 4px coral;
+}
+.row{
+    width: 100%;
+    height: 500px;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.col{
+    width: 200px;
+    height: 350px;
+    border: 2px double burlywood;
+    background-color: rgb(79, 41, 41);
+}
+#box{
+   background-color: bisque;
+}
+#box h1{
+    text-align: center;
+    font-size: 100px;
+    padding: 20px;
+    
+
+}
+#box p{
+    text-align: center;
+    font-size: larger;
+    font-family: "Dancing Script", cursive;
+     font-optical-sizing: auto;
+     font-weight: bold;
+
+}
+
+
+.col img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    transition: transform 1s ease-in-out;
+}
+ .col{
+    transition: transform 1s ease;
+}
+/* Individual hover effects */
+/* .c1:hover {
+    transform: rotateY(90deg);
+}
+.c2:hover {
+    transform: rotateY(90deg);
+}
+.c3:hover{
+    transform: rotateY(90deg);
+}
+.c4:hover {
+    transform: rotateY(90deg);
+} */ 
+ 
+.col h3{
+    text-align: center;
+}
+.col img:hover{
+    transform: scale(1.5);
+}
+.col:hover{
+    transform: scale(1.5);
+}
+footer{
+    background-color: rgb(79, 41, 41);
+    color: white;
+    width: auto;
+    height: 90px;
+    text-align: center;
+    padding: 60px;
+}
+#icon{
+    padding: 20px;
+    font-size: xx-large;
+    
+  
+    
+}
